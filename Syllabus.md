@@ -1,4 +1,4 @@
-1. Introduction to CMake
+0. Introduction to CMake
    1. Define the problem CMake is solving
    1. Quick comparison with some other common tools
 1. "Hello, world!"
