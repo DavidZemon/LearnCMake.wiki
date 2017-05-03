@@ -14,6 +14,7 @@
 1. In-Depth Syntax
    1. Variables
    1. `if` & `foreach`
+   1. Generator Expressions
    1. Macros
    1. Functions
 1. Installing Software
