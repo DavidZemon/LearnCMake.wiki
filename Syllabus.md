@@ -17,14 +17,6 @@
    1. Generator Expressions
    1. Macros
    1. Functions
-1. Installing Software
-   1. `install()` Function
-   1. Exported targets
-1. Packaging Software
-   1. Archive
-   1. RPM & DEB
-   1. NSIS (Windows *.exe format)
-   1. Others...
 1. Importing Dependencies: `find_package` Function
    1. General usage
    1. Custom packages
@@ -34,6 +26,14 @@
         * find_library
         * find_path
         * find_program
+1. Installing Software
+   1. `install()` Function
+   1. Exported targets
+1. Packaging Software
+   1. Archive
+   1. RPM & DEB
+   1. NSIS (Windows *.exe format)
+   1. Others...
 1. Miscellaneous
    1. Cross-compiling/Custom Toolchain files
    1. Generating files during CMake execution
