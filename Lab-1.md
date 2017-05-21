@@ -3,6 +3,9 @@ Introduction
 
 We're going to add a third library to the project which will be an alternative to `useful`. The code for `useful` will switch between using `useful` and this new library based on a preprocessor definition (`#ifdef`).
 
+Steps
+-----
+
 1. Create a new library (in a new child directory) named `lower`, containing a single source file.
 1. Set a preprocessor definition, `LOWER` on the `lower` library such that any dependent targets of `lower` also inherit that definition.
 1. Add a CMake option that allows the user to easily switch between three different implementations for `useless`:
