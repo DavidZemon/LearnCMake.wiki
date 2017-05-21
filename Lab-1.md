@@ -6,6 +6,9 @@ We're going to add a third library to the project which will be an alternative t
 Steps
 -----
 
+1. Read about the [`add_subdirectory(...)`](https://cmake.org/cmake/help/v3.0/command/add_subdirectory.html) command and segregate the relevant CMake scripting code into separate `CMakeLists.txt` files, one in each of the project's subdirectories.
+   * This is also an opportune time to create a new directory for the main executable, containing `main.cpp` and its own `CMakeLists.txt` file.
+   * Global code, such as the invocation of the `project()` command, can and should be left in the primary `CMakeLists.txt` script at the root of the project.
 1. Create a new library (in a new child directory) named `lower`, containing a single source file and an appropriate header in the common `include` directory.
 1. Implement a `to_lower(...)` function, similar to `upper`'s `to_upper(...)` function.
 1. Set a preprocessor definition, `LOWER` on the `lower` library such that any dependent targets of `lower` also inherit that definition.
