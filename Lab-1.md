@@ -6,7 +6,8 @@ We're going to add a third library to the project which will be an alternative t
 Steps
 -----
 
-1. Create a new library (in a new child directory) named `lower`, containing a single source file.
+1. Create a new library (in a new child directory) named `lower`, containing a single source file and an appropriate header in the common `include` directory.
+1. Implement a `to_lower(...)` function, similar to `upper`'s `to_upper(...)` function.
 1. Set a preprocessor definition, `LOWER` on the `lower` library such that any dependent targets of `lower` also inherit that definition.
 1. Add a CMake option that allows the user to easily switch between three different implementations for `useless`:
    1. Original case: `useless` is dependent on neither `upper` or `lower`.
