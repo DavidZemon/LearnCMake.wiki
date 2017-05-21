@@ -6,7 +6,7 @@ This gunna learn you some CMake.
 Content
 =======
 
-* [Syllabus](https://github.com/DavidZemon/LearnCMake/wiki/Syllabus)
+* [Syllabus](Syllabus)
 * [Presentation Slides](https://davidzemon.github.io/LearnCMake/)
 * [Labs](https://github.com/DavidZemon/LearnCMake_Labs)
-* Lab Instructions (Coming soon...)
+* [Lab Instructions](Lab Instructions)
