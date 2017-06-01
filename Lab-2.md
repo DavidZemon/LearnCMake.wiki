@@ -23,4 +23,10 @@ Part 2
 In this section you're going to build a special Make target to generate a complete package for your customer using your own custom CMake function and a few built-in functions.
 
 1. Shared libraries are good, right? Switch all of the libraries in this project to be dynamically rather than statically linked.
-1. Coming soon...
+1. Using any combination(s) of `add_custom_target` or `add_custom_command` that you like, "install" the necessary files into a staging directory within the project's binary directory. Those files should include:
+   * The `HelloWorld` executable
+   * All three shared libraries
+   * Headers from the project's `include` directory
+1. Create a new target named `my_install` (you'll see that `install` is a reserved target name, and we'll learn about it later) via the `add_custom_target` function.
+
+Note that this is a very open-ended lab. You'll want to familiarize yourself with CMake's `-E` argument and its various options (hint: [see this help page](https://cmake.org/cmake/help/v3.2/manual/cmake.1.html#command-line-tool-mode)). You'll also need to become familiar with various CMake functions that may or may not have been explicitly taught in the slides. Make use of generator expressions to ensure cross-platform compatibility, rather than relying on hard-coded filenames for the executable and libraries.
