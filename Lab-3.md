@@ -11,7 +11,8 @@ Instructions
 Part 1
 ------
 
-1. Download the reverse library - either the [tar.gz](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.tar.gz) or the [zip] archives - from the GitHub releases page.
+1. Download the reverse library from the GitHub releases page: use the  [tar.gz](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.tar.gz) on Linux or the [zip](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.tar.gz) for Windows.
 1. Extract the reverse library anywhere on your machine - be sure to take note of its path. To keep your code synchronized with the repository, extract it to `~/software/reverse`.
 1. Using the `find_path()` function, find the root of the `reverse` library directory. This is a common practice when finding dependencies because it gives you an easy way to find all remaining pieces of information, such as header include directories, library archives, version files, and executables.
-1. Using the root variable from above, invoke `find_path()` and `find_library()` to find the reverse header include path as the reverse library, using the `HINTS` parameter to point CMake in the right direction.
+1. Using the root variable from above, invoke `find_path()` and `find_library()` to find the reverse header include path and the reverse library archive.
+1. Utilize the new variables, one for reverse's header include path and another for the library archive, to update the `HelloWorld` executable such that it reverses the characters in your name prior to printing it.
