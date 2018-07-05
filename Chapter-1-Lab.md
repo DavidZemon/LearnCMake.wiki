@@ -13,7 +13,7 @@ Steps
 1. Implement a `to_lower(...)` function, similar to `upper`'s `to_upper(...)` function.
 1. Set a preprocessor definition, `LOWER` on the `lower` library such that any dependent targets of `lower` also inherit that definition.
 1. Add a CMake option that allows the user to easily switch between three different implementations for `useless`:
-   1. Original case: `useless` is dependent on neither `upper` or `lower`.
+   1. Original case: `useless` is dependent on neither `upper` nor `lower`.
    1. Uppercase: `useless` is dependent on `upper`.
    1. Lowercase: `useless` is dependent on `lower`.
 1. Utilize the preprocessor definition(s) set above in the `useless` code to switch between the three implementations.
