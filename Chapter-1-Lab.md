@@ -1,12 +1,12 @@
 Introduction
-------------
+============
 
 We're going to add a third library to the project which will be an alternative to `useful`. The code for `useful` will
 switch between using `useful` and this new library based on a preprocessor definition (`#ifdef`). We'll also take the
 time to refactor our growing project's build system into smaller and more modular pieces.
 
 Instructions
-------------
+============
 
 0. Read about the [`add_subdirectory(...)`](https://cmake.org/cmake/help/v3.0/command/add_subdirectory.html) command and
    segregate the relevant CMake scripting code into separate `CMakeLists.txt` files, one in each of the project's
