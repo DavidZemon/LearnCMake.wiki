@@ -17,3 +17,4 @@ For a brief introduction to CMake, let's create a project with the following goa
    build targets.
 1. Use CMake's transitive dependency resolution to ensure that `HelloWorld` has the simplest possible build system
    configuration.
+1. Public header files can go in a shared `include` folder under the root directory.
