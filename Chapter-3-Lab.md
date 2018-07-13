@@ -22,7 +22,7 @@ Part 1
    Windows.
 1. Extract the reverse library anywhere on your machine - be sure to take note of its path. To keep your code
    synchronized with the repository, extract it to `~/software/reverse`.
-1. Using the `find_path()` function, find the root of the `reverse` library directory. This is a common practice when
+1. Using the `find_path()` function, find the root of the `reverse` library directory. This is common practice when
    finding dependencies because it gives you an easy way to find all remaining pieces of information, such as header
    include directories, library archives, version files, and executables.
 1. Using the root variable from above, invoke `find_path()` and `find_library()` to find the reverse header include path
