@@ -20,3 +20,4 @@ Content
 * [Presentation Slides](https://davidzemon.github.io/LearnCMake/)
 * [Labs](https://github.com/DavidZemon/LearnCMake_Labs)
 * [Lab & Demo Instructions](Lab-&-Demo-Instructions)
+* [Lab Supplementals](https://github.com/DavidZemon/LearnCMake_Supplementals)
