@@ -18,7 +18,7 @@ Part 1
 
 0. Download the reverse library from the GitHub releases page: use the
    [tar.gz](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.tar.gz) on Linux or
-   the [zip](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.tar.gz) for
+   the [zip](https://github.com/DavidZemon/LearnCMake_Supplementals/releases/download/v1.0.0/reverse.zip) for
    Windows.
 1. Extract the reverse library anywhere on your machine - be sure to take note of its path. To keep your code
    synchronized with the repository, extract it to `~/software/reverse`.
