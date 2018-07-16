@@ -17,6 +17,7 @@ Content
 =======
 
 * [Syllabus](Syllabus)
+* [Schedule](Schedule)
 * [Presentation Slides](https://davidzemon.github.io/LearnCMake/)
 * [Labs](https://github.com/DavidZemon/LearnCMake_Labs)
 * [Lab & Demo Instructions](Lab-&-Demo-Instructions)
