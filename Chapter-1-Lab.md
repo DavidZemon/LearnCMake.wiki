@@ -1,9 +1,9 @@
 Introduction
 ============
 
-We're going to add a third library to the project which will be an alternative to `useful`. The code for `useful` will
-switch between using `useful` and this new library based on a preprocessor definition (`#ifdef`). We'll also take the
-time to refactor our growing project's build system into smaller and more modular pieces.
+We're going to add a third library to the project which will be an alternative to `upper`. The code for
+`useful` will switch between using `upper` and this new library based on a preprocessor definition (`#ifdef`). We'll
+also take the time to refactor our growing project's build system into smaller and more modular pieces.
 
 Instructions
 ============
